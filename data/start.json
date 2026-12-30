@@ -1,0 +1,126 @@
+{
+  "_help": "قائمة الروابط اللي بتظهر في صفحة START. كل رابط: title (نص أو بالـ6 لغات) و subtitle اختياري و url و view (1 = webview1 ، 2 = webview2) و allowed (اختياري: دومينات مسموحة في webview2 غير دومين الرابط نفسه) و enabled (false لإخفاء الرابط).",
+  "version": 1,
+  "items": [
+    {
+      "id": "site-1",
+      "title": {
+        "ar": "الموقع الرسمي",
+        "en": "Official Website",
+        "es": "Sitio oficial",
+        "vi": "Trang chính thức",
+        "hi": "आधिकारिक वेबसाइट",
+        "pt": "Site oficial"
+      },
+      "subtitle": {
+        "ar": "ملفات جاهزة",
+        "en": "Ready-made files ",
+        "es": "Archivos listos",
+        "vi": "Tệp có sẵn",
+        "hi": "तैयार फ़ाइलें",
+        "pt": "Arquivos prontos"
+      },
+      "url": "https://youssef-999-ffprov316196113nsn.blogspot.com/?m=1",
+      "view": 1,
+      "allowed": [],
+      "enabled": true
+    },
+    {
+      "id": "site-2",
+      "title": {
+        "ar": "صانع قلتشات 1",
+        "en": "Glitch Maker 1",
+        "es": "Creador de Glitches 1",
+        "vi": "Trình tạo Glitch 1",
+        "hi": "ग्लिच निर्माता 1",
+        "pt": "Criador de Glitches 1"
+      },
+      "subtitle": {
+        "ar": "MAKER 1",
+        "en": "MAKER 1",
+        "es": "MAKER 1",
+        "vi": "MAKER 1",
+        "hi": "MAKER 1",
+        "pt": "MAKER 1"
+      },
+      "url": "https://kenmodz.com/",
+      "view": 2,
+      "allowed": [
+        "example.org",
+        "iana.org"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "site-3",
+      "title": {
+        "ar": "طريقة استخدام صانع قلتشات  1",
+        "en": "How to Use  1",
+        "es": "Cómo usar  1",
+        "vi": "Cách sử dụng Trình tạo Glitch 1",
+        "hi": "ग्लिच निर्माता 1 का उपयोग कैसे करें",
+        "pt": "Como usar o Criador de Glitches 1"
+      },
+      "subtitle": "",
+      "url": "https://youtu.be/-B60oUuhMvE?si=LHzCGZ_Ed9KAtDtp",
+      "view": 1,
+      "allowed": [],
+      "enabled": true
+    },
+    {
+      "id": "site-4",
+      "title": {
+        "ar": "صانع قلتشات 2",
+        "en": "Glitch Maker 2",
+        "es": "Creador de Glitches 2",
+        "vi": "Trình tạo Glitch 2",
+        "hi": "ग्लिच निर्माता 2",
+        "pt": "Criador de Glitches 2"
+      },
+      "subtitle": {
+        "ar": "MAKER 2",
+        "en": "MAKER 2",
+        "es": "MAKER 2",
+        "vi": "MAKER 2",
+        "hi": "MAKER 2",
+        "pt": "MAKER 2"
+      },
+      "url": "https://fishmodz.top",
+      "view": 1,
+      "allowed": [],
+      "enabled": true
+    },
+    {
+      "id": "site-5",
+      "title": {
+        "ar": "طريقه استخدام صانع قلتشات 2",
+        "en": "How to Use  2",
+        "es": "Cómo usar  2",
+        "vi": "Cách sử dụng Trình tạo Glitch 2",
+        "hi": "ग्लिच निर्माता 2 का उपयोग कैसे करें",
+        "pt": "Como usar o Criador de Glitches 2"
+      },
+      "subtitle": "",
+      "url": "https://youtu.be/A0tSjYjqlIU?si=JCIgvbE6hDRGTrB8",
+      "view": 1,
+      "allowed": [],
+      "enabled": true
+    },
+    {
+      "id": "site-6",
+      "title": {
+        "ar": "صانع سكنات 3",
+        "en": "Glitch Maker 3",
+        "es": "Creador de Glitches 3",
+        "vi": "Trình tạo Glitch 3",
+        "hi": "ग्लिच निर्माता 3",
+        "pt": "Criador de Glitches 3"
+      },
+      "subtitle": "MAKER 3",
+      "url": "https://kmmodff.duckdns.org",
+      "view": 2,
+      "allowed": [],
+      "enabled": true
+    }
+  ]
+}

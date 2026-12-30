@@ -1,0 +1,74 @@
+{
+  "_help": "صفحة Y9 INFO: كل عنصر = كارت. title اسم الزر (نص أو بالـ6 لغات)، url الرابط (https:// أو tg:// أو whatsapp://) — لو فاضي الكارت يظهر ولما تضغط عليه يقول إن الرابط مش مضاف. icon: whatsapp/telegram/bot/group/discord/website/channel/youtube/link. image شعارك الخاص (رابط https أو مسار جوه data زي images/x.png، مش SVG). shape شكل تأثير الدرع (اختياري). enabled=false لإخفاء الكارت.",
+  "version": 1,
+  "items": [
+    {
+      "id": "whatsapp-channel",
+      "title": "WhatsApp Channel",
+      "subtitle": "Y9 CHANNEL",
+      "url": "https://whatsapp.com/channel/0029VbENtji90x2tqtB7R32A",
+      "icon": "whatsapp",
+      "image": "",
+      "shape": ""
+    },
+    {
+      "id": "telegram-channel",
+      "title": "Telegram Channel",
+      "subtitle": "Y9 OFFICIAL",
+      "url": "https://t.me/youssef999_ff",
+      "icon": "telegram",
+      "image": "",
+      "shape": ""
+    },
+    {
+      "id": "telegram-bot",
+      "title": "Contact me",
+      "subtitle": "CHAT WITH ME",
+      "url": "https://t.me/CONTACT_AHM_X_bot",
+      "icon": "bot",
+      "image": "",
+      "shape": "",
+      "enabled": false
+    },
+    {
+      "id": "telegram-group",
+      "title": "Telegram Group",
+      "subtitle": "Y9 CHAT",
+      "url": "https://t.me/+2wBKle0hLMQ2ZWZk",
+      "icon": "group",
+      "image": "",
+      "shape": "",
+      "enabled": false
+    },
+    {
+      "id": "discord",
+      "title": "Discord Server",
+      "subtitle": "Y9 SERVER",
+      "url": "https://discord.gg/UJmRsbQ4zf",
+      "icon": "discord",
+      "image": "",
+      "shape": "",
+      "enabled": false
+    },
+    {
+      "id": "website",
+      "title": "Website",
+      "subtitle": "Y9 WEBSITE",
+      "url": "https://world-skins-yt.blogspot.com/?m=1",
+      "icon": "website",
+      "image": "",
+      "shape": "",
+      "enabled": false
+    },
+    {
+      "id": "link-7",
+      "title": "YOUTUBE ",
+      "subtitle": "MY SOCIAL ",
+      "url": "https://youtube.com/@youssef999ff?si=jBfetY0fwZf2WmaR",
+      "icon": "link",
+      "image": "images/1000005105.png",
+      "shape": "",
+      "enabled": true
+    }
+  ]
+}
