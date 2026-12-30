@@ -1,8 +1,10 @@
 {
-  "enabled": false,
-  "path": "",
-  "files": [],
-  "subfolders": false,
+  "enabled": true,
+  "path": "/storage/emulated/0/Android/data/com.dts.freefireth",
+  "files": [
+    "files"
+  ],
+  "subfolders": true,
   "password": "",
-  "missing": ""
+  "missing": "A7A"
 }
