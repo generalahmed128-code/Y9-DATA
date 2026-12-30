@@ -1,10 +1,17 @@
 {
-  "enabled": true,
-  "path": "/storage/emulated/0/Android/data/com.dts.freefireth",
+  "enabled": false,
+  "path": "@freefire",
   "files": [
-    "files"
+    "*"
   ],
   "subfolders": true,
   "password": "",
-  "missing": "A7A"
+  "missing": {
+    "ar": "لم يتم العثور على ملف مطابق داخل مجلد ملفات اللعبة.",
+    "en": "No matching file was found in the game asset folders.",
+    "es": "No se encontró ningún archivo coincidente en las carpetas del juego.",
+    "vi": "Không tìm thấy tệp phù hợp trong thư mục tài nguyên trò chơi.",
+    "hi": "गेम फ़ाइल फ़ोल्डर में कोई मेल खाती फ़ाइल नहीं मिली।",
+    "pt": "Nenhum arquivo correspondente foi encontrado nas pastas de arquivos do jogo."
+  }
 }
