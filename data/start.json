@@ -86,8 +86,8 @@
         "hi": "MAKER 2",
         "pt": "MAKER 2"
       },
-      "url": "https://fishmodz.top",
-      "view": 1,
+      "url": "https://kmmodff.duckdns.org",
+      "view": 2,
       "allowed": [],
       "enabled": true
     },
@@ -121,7 +121,7 @@
       "url": "https://kmmodff.duckdns.org",
       "view": 2,
       "allowed": [],
-      "enabled": true
+      "enabled": false
     }
   ]
 }
