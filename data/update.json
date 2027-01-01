@@ -1,6 +1,6 @@
 {
   "latestVersion": "8.0.2",
-  "force": true,
+  "force": false,
   "title": {
     "ar": "تحديث جديد متاح",
     "en": "New update available",
