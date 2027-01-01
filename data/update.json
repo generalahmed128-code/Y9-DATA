@@ -1,5 +1,5 @@
 {
-  "latestVersion": "8.0.1",
+  "latestVersion": "0.0.0",
   "force": false,
   "title": {
     "ar": "تحديث جديد متاح",
@@ -26,13 +26,13 @@
       "hi": "अभी अपडेट करें 📥",
       "pt": "Atualizar agora 📥"
     },
-    "url": "https://github.com/generalahmed128-code/Y9-DATA/releases/latest/download/Y9-PRO.apk",
-    "urlLite": "https://github.com/generalahmed128-code/Y9-DATA/releases/latest/download/Y9-PRO-LITE.apk"
+    "url": "https://github.com/generalahmed128-code/Y9-DATA/releases/download/v8.0.2/Y9-PRO.apk",
+    "urlLite": "https://github.com/generalahmed128-code/Y9-DATA/releases/download/v8.0.2/Y9-PRO-LITE.apk"
   },
-  "mode": "link",
+  "mode": "internal",
   "apk": {
-    "url": "https://y9-skins-tool-v11.blogspot.com/2026/12/120-fps.html?m=1",
-    "urlLite": ""
+    "url": "https://github.com/generalahmed128-code/Y9-DATA/releases/download/v8.0.2/Y9-PRO.apk",
+    "urlLite": "https://github.com/generalahmed128-code/Y9-DATA/releases/download/v8.0.2/Y9-PRO-LITE.apk"
   },
   "dialog": true
 }
