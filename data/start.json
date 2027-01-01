@@ -27,22 +27,6 @@
       "shizuku": true
     },
     {
-      "id": "site-6",
-      "title": {
-        "ar": "تحسين سلاسه لعبة",
-        "en": "Improve Game Smoothness",
-        "es": "Mejorar la fluidez del juego",
-        "vi": "Cải thiện độ mượt của trò chơi",
-        "hi": " गेम की स्मूथनेस में सुधार",
-        "pt": "Melhorar a fluidez do jogo"
-      },
-      "subtitle": "MAX FPS",
-      "url": "https://y9-skins-tool-v11.blogspot.com/2026/12/120-fps.html?m=1",
-      "view": 2,
-      "allowed": [],
-      "enabled": true
-    },
-    {
       "id": "site-2",
       "title": {
         "ar": "صانع قلتشات 1",
@@ -120,6 +104,38 @@
       "subtitle": "",
       "url": "https://youtu.be/x4XkEK9ar4Q?si=vTr7TQ7tMhSPq1lR",
       "view": 1,
+      "allowed": [],
+      "enabled": true
+    },
+    {
+      "id": "site-6",
+      "title": {
+        "ar": "تحسين سلاسه لعبة",
+        "en": "Improve Game Smoothness",
+        "es": "Mejorar la fluidez del juego",
+        "vi": "Cải thiện độ mượt của trò chơi",
+        "hi": " गेम की स्मूथनेस में सुधार",
+        "pt": "Melhorar a fluidez do jogo"
+      },
+      "subtitle": "MAX FPS",
+      "url": "https://y9-skins-tool-v11.blogspot.com/2026/12/120-fps.html?m=1",
+      "view": 2,
+      "allowed": [],
+      "enabled": true
+    },
+    {
+      "id": "site-7",
+      "title": {
+        "ar": "تحسين ايم ",
+        "en": "Aim Improvement",
+        "es": "Mejora de la puntería",
+        "vi": "Cải thiện khả năng ngắm bắn",
+        "hi": "निशाना लगाने में सुधार",
+        "pt": "Melhoria da mira"
+      },
+      "subtitle": "PERFECT AIM",
+      "url": "https://y9-skins-tool-v11.blogspot.com/2027/01/perfect-aim.html?m=1",
+      "view": 2,
       "allowed": [],
       "enabled": true
     }
