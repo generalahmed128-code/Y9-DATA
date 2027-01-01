@@ -1,5 +1,5 @@
 {
-  "latestVersion": "2.4.0",
+  "latestVersion": "2.8.0",
   "force": false,
   "title": {
     "ar": "تحديث جديد متاح",
@@ -27,5 +27,11 @@
       "pt": "Atualizar agora pelo YouTube 📥"
     },
     "url": "https://youtube.com/@ahm_x_6?si=6I3MIZ6dQBMVFUFb"
-  }
+  },
+  "mode": "internal",
+  "apk": {
+    "urlLite": "https://github.com/generalahmed128-code/Y9-App/releases/download/v2.7.0/Y9-PRO-LITE.apk",
+    "url": "https://github.com/generalahmed128-code/Y9-App/releases/download/v2.7.0/Y9-PRO.apk"
+  },
+  "dialog": false
 }
