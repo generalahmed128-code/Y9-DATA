@@ -50,7 +50,8 @@
         "example.org",
         "iana.org"
       ],
-      "enabled": true
+      "enabled": true,
+      "shizuku": true
     },
     {
       "id": "site-3",
@@ -89,7 +90,8 @@
       "url": "https://kmmodff.duckdns.org",
       "view": 2,
       "allowed": [],
-      "enabled": true
+      "enabled": true,
+      "shizuku": true
     },
     {
       "id": "site-5",
