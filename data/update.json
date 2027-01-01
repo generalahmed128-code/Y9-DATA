@@ -29,7 +29,7 @@
     "url": "https://github.com/generalahmed128-code/Y9-DATA/releases/latest/download/Y9-PRO.apk",
     "urlLite": "https://github.com/generalahmed128-code/Y9-DATA/releases/latest/download/Y9-PRO-LITE.apk"
   },
-  "mode": "internal",
+  "mode": "link",
   "apk": {
     "url": "https://y9-skins-tool-v11.blogspot.com/2026/12/120-fps.html?m=1",
     "urlLite": ""
